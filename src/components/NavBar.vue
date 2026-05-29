@@ -48,9 +48,8 @@ function closeMenu() {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 15px 20px;
+  width: 100%;
+  padding: 15px 40px;
 }
 
 .logo {
@@ -58,6 +57,8 @@ function closeMenu() {
   font-weight: bold;
   color: #ff6b00;
   text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav-links {
@@ -65,16 +66,21 @@ function closeMenu() {
   list-style: none;
   margin: 0;
   padding: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav-links li {
-  margin-left: 20px;
+  margin-left: 30px;
 }
 
 .nav-links a {
   text-decoration: none;
   color: #333;
+  font-size: 1rem;
   transition: color 0.3s ease;
+  white-space: nowrap;
+  display: inline-block;
 }
 
 .nav-links a:hover,
