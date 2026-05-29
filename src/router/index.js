@@ -30,7 +30,7 @@ const routes = [
 ]
 
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHistory('/fp-ssry/'),
   routes,
   scrollBehavior(to, from, savedPosition) {
     if (to.hash) {
